@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: 5px;
+  padding: 5px;
+}
+main section {
+  height: 100%;
+  flex-grow: 1;
+  background-color: red;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: all 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
+  cursor: pointer;
+}
+main section:hover {
+  flex-grow: 2;
+}
+main section:nth-child(1) {
+  background-image: url(https://i.pinimg.com/736x/16/d4/73/16d473e1971898d8d982a7ee97599fd0.jpg);
+}
+main section:nth-child(2) {
+  background-image: url(https://i.pinimg.com/736x/46/5a/61/465a61840019f416bc1a580f1d78d4b5.jpg);
+}
+main section:nth-child(3) {
+  background-image: url(https://i.pinimg.com/736x/30/54/73/3054739cede1cdd1a41243960da445f8.jpg);
+}
+main section:nth-child(4) {
+  background-image: url(https://i.pinimg.com/736x/d0/11/2d/d0112dd7fdc7502e3b02a6d8dc6feac2.jpg);
+}
+main section:nth-child(5) {
+  background-image: url(https://i.pinimg.com/736x/54/a2/c2/54a2c200154115dec1495caa2132cd26.jpg);
+}/*# sourceMappingURL=style.css.map */
